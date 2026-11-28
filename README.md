@@ -4,7 +4,7 @@
 
 > **One Platform. Multiple Travel Modes. Smarter Price Intelligence.**
 
-🌐 **Live Demo:** https://travelpulse-india-vinod.netlify.app/
+🌐 **Live Demo:** [https://travelpulse-india-vinod.netlify.app/](https://6b0a784df56ecc8e248176ce--travelpulse-india-vinod.netlify.app/)
 
 ---
 
